@@ -1,0 +1,20 @@
+# fastlane/Appfile
+app_identifier("com.example.kashtakala") # The bundle identifier of your app
+apple_id("apple@example.com") # Your Apple ID
+
+# fastlane/Fastfile
+default_platform(:android)
+
+platform :android do
+  desc "Submit a new Beta Build to Play Store Internal Track"
+  lane :beta do
+    gradle(task: "bundle", build_type: "Release")
+    upload_to_play_store(track: 'internal')
+  end
+
+  desc "Deploy a new version to the Google Play Store"
+  lane :deploy do
+    gradle(task: "bundle", build_type: "Release")
+    upload_to_play_store
+  end
+end

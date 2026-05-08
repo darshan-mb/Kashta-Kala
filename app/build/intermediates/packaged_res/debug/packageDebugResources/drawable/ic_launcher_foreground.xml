@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Vertical Plank -->
+    <path
+        android:fillColor="@color/wood_light"
+        android:pathData="M40,32h6v44h-6z" />
+        
+    <!-- Slanted planks forming K -->
+    <path
+        android:fillColor="@color/wood_light"
+        android:pathData="M46,54l16,-20h8l-18,20l20,24h-8l-18,-24" />
+
+    <!-- Accent Detail -->
+    <path
+        android:fillColor="@color/wood_accent"
+        android:pathData="M54,20c18.78,0 34,15.22 34,34s-15.22,34 -34,34s-34,-15.22 -34,-34s15.22,-34 34,-34M54,16c-20.99,0 -38,17.01 -38,38s17.01,38 38,38s38,-17.01 38,-38s-17.01,-38 -38,-38z" />
+
+</vector>

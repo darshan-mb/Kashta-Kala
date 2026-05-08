@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.example.kashtakala.app-mergeDebugResources-78:/values-v23/values-v23.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\Darshan\\.gradle\\caches\\9.0-milestone-1\\transforms\\233d2f4b13c21a90492a1735512ec72e\\transformed\\work-runtime-2.9.0\\res\\values-v23\\values-v23.xml",
+                    "from": {
+                        "startLines": "2,3",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,121",
+                        "endColumns": "65,62",
+                        "endOffsets": "116,179"
+                    }
+                }
+            ]
+        }
+    ]
+}
